@@ -1,0 +1,186 @@
+body{
+     background-image: url(../image/background.jpg);
+    background-size: cover;
+    display: flex;
+   
+    
+    }
+
+
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel+Decorative&display=swap');
+
+    .thoran{
+        height: 800px;
+        width: 1700px;
+        animation-name: thoran-1;
+        animation-duration: 6s;
+        position: relative;
+        
+    }
+
+
+    @keyframes thoran-1{
+         from{
+            transform: translateY(-200px);
+         }
+    }
+
+    .couple{
+        display: flex;
+        position: absolute;
+         top: 110px;
+        left: 600px;
+        height: 50%;
+        width: 30%;
+        animation: couple_center;
+        animation-duration: 10s;
+
+       
+       
+        
+        
+    }
+
+    @keyframes couple_center {
+        from{
+            transform: translateY(-700px);
+            
+        }
+        
+    }
+
+   .invitation {
+  position: absolute;
+  top: 90px;            
+  left: 38%;              
+ 
+   font-family: 'Great Vibes', cursive;
+  text-transform: uppercase;
+  letter-spacing: 15px;
+  font-size: 3rem;
+
+  
+  font-size: 3rem;
+  font-weight: bold;
+  color: #1a237e; 
+  text-shadow:  2px 2px  #ffd700;  
+
+  z-index: 2;
+  text-decoration: underline;
+}
+
+.flowers{
+    position: absolute;
+    top:0;
+    left: 0;
+    width: 100%;
+
+
+}
+
+.peacock-1
+{
+    animation: pp;
+    animation-duration: 2s;
+    position: absolute;
+    top: 50%;
+    left: 70%;
+
+}  
+
+.peacock-2
+{
+    animation: pp;
+    animation-duration: 2s;
+    position: absolute;
+    top: 50%;
+    left: 10%;
+
+}  
+
+
+@keyframes pp {
+    from{
+        /* transform: translateX(500%); */
+       transform:scale(5);
+    }
+    
+}
+
+
+.main{
+
+position: absolute;
+  top: 490px;            
+  left: 38%;              
+ 
+}
+
+.main {
+  font-family: "Tangerine", cursive;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 28px;
+}
+.of{
+    margin-left: 40%;
+}
+
+.krishnaa{
+  position: absolute;
+  top: 699px;            
+  left: 15%;   
+
+  font-family: "Tangerine", cursive;
+  font-weight: 900;
+  font-style: normal;
+  font-size:60px;
+}
+
+.Radhaa{
+  position: absolute;
+  top: 699px;            
+  left: 78%;   
+
+  font-family: "Tangerine", cursive;
+  font-weight: 900;
+  font-style: normal;
+  font-size:60px;
+}
+.and{
+
+     position: absolute;
+  top: 799px;            
+  left: 50%;  
+   font-family: "Tangerine", cursive;
+  font-weight: 900;
+  font-style: normal;
+  font-size:60px;
+}
+
+
+.Venue{
+ 
+  position: absolute;
+  top: 890px;            
+  left: 5%;  
+   font-family: "Tangerine", cursive;
+  font-weight: 900;
+  font-style: normal;
+  font-size:40px;
+}
+.date{
+
+     position: absolute;
+  top: 890px;            
+  left: 60%;  
+   font-family: "Tangerine", cursive;
+  font-weight: 900;
+  font-style: normal;
+  font-size:40px;
+}
+
+
+
+
+
